@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chi Tiết Sản Phẩm - KONO | Giải Pháp Hạ Tầng Kỹ Thuật Thông Minh</title>
+  <meta name="description" content="Chi tiết thông số kỹ thuật, bản vẽ CAD và mô tả ứng dụng các dòng cửa thăm trần, nắp che van nước âm tường chính hãng KONO.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5/dist/fancybox/fancybox.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="KONO">
+        <img src="assets/images/KONO-logo.png" alt="KONO Tiện ích cuộc sống">
+      </a>
+
+      <nav class="main-nav" aria-label="Menu chính">
+        <a class="nav-link" href="index.html">Vấn đề</a>
+        <a class="nav-link" href="products.html">Giải pháp</a>
+        <a class="nav-link" href="index.html#process">Quy trình</a>
+        <a class="nav-link" href="index.html#benefits">Lợi ích</a>
+        <a class="nav-link" href="index.html#projects">Dự án đã thi công</a>
+        <a class="nav-link" href="index.html#blog">Bài viết</a>
+        <a class="nav-link" href="contact.html">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="hotline-text">Hotline: 0905 653 198</span>
+        <a class="quote-button" href="index.html#contact">
+          <span>NHẬN BÁO GIÁ</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" data-menu-toggle>
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <nav aria-label="Menu di động">
+        <a href="index.html">Vấn đề</a>
+        <a href="products.html">Giải pháp</a>
+        <a href="index.html#process">Quy trình</a>
+        <a href="index.html#benefits">Lợi ích</a>
+        <a href="index.html#projects">Dự án đã thi công</a>
+        <a href="index.html#blog">Bài viết</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="mobile-actions">
+        <span class="hotline-text">Hotline: 0905 653 198</span>
+        <a class="quote-button" href="index.html#contact">
+          <span>NHẬN BÁO GIÁ</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Product Detail Layout -->
+    <section class="products-layout-kono-new">
+      <div class="container products-layout-inner-kono-new">
+        <!-- Sidebar (Left Column) -->
+        <aside class="products-sidebar-kono-new">
+          <!-- Search Box -->
+          <div class="filter-card-kono-new">
+            <h3>
+              <i data-lucide="search"></i>
+              <span>Tìm kiếm sản phẩm</span>
+            </h3>
+            <form action="products.html" method="GET" class="search-bar-kono-new">
+              <input type="text" name="search" placeholder="Nhập từ khóa tìm kiếm..." required>
+              <button type="submit" aria-label="Tìm kiếm">
+                <i data-lucide="arrow-right"></i>
+              </button>
+            </form>
+          </div>
+
+          <!-- Categories List -->
+          <div class="filter-card-kono-new">
+            <h3>
+              <i data-lucide="layers"></i>
+              <span>Danh mục sản phẩm</span>
+            </h3>
+            <ul class="filter-list-kono-new">
+              <li><a href="products.html?category=all">Tất cả sản phẩm</a></li>
+              <li><a href="products.html?category=cua-tham-hop-ky-thuat">Cửa thăm hộp kỹ thuật</a></li>
+              <li><a href="products.html?category=cua-tham-tran">Cửa thăm trần</a></li>
+              <li><a href="products.html?category=nap-che-van-nuoc">Nắp che van nước</a></li>
+              <li><a href="products.html?category=cua-ky-thuat-tu-dien">Cửa kỹ thuật tủ điện</a></li>
+            </ul>
+          </div>
+
+          <!-- Related Category Products Sidebar List -->
+          <div class="filter-card-kono-new">
+            <h3>
+              <i data-lucide="package-search"></i>
+              <span>Sản phẩm cùng loại</span>
+            </h3>
+            <div class="related-products-sidebar-kono-new" id="sidebar-related-list">
+              <!-- Rendered dynamically by JS -->
+            </div>
+          </div>
+        </aside>
+
+        <!-- Main Product Detail (Right Column) -->
+        <div class="detail-main-kono-new" id="product-detail-container">
+          <!-- Product Detail Content Grid -->
+          <div class="detail-content-grid-kono-new">
+            <!-- Left: Product Image -->
+            <div class="detail-image-box-kono-new">
+              <a href="" data-fancybox="product" id="product-main-image-link" class="gallery-item-kono-new">
+                <img src="" id="product-main-image" alt="Hình ảnh sản phẩm KONO">
+                <div class="gallery-zoom-badge-kono-new">
+                  <i data-lucide="maximize-2"></i>
+                </div>
+              </a>
+            </div>
+            
+            <!-- Right: Product Basic Specs & CTA -->
+            <div class="detail-info-box-kono-new">
+              <div class="product-modal-tags-kono-new">
+                <span class="product-modal-tag-kono-new" id="detail-category-tag">...</span>
+                <span class="product-modal-tag-kono-new material-tag-kono-new" id="detail-material-tag">...</span>
+              </div>
+              <h2 id="detail-product-title">Tên sản phẩm</h2>
+              
+              <h4 class="product-modal-section-title-kono-new">Thông số nổi bật:</h4>
+              <ul class="product-detail-specs-kono-new" id="detail-specs-list">
+                <!-- Rendered dynamically by JS -->
+              </ul>
+
+              <div class="product-detail-footer-actions-kono-new">
+                <a href="tel:0905653198" class="detail-cta-call-kono-new">
+                  <i data-lucide="phone"></i>
+                  <span>Gọi ngay: 0905 653 198</span>
+                </a>
+                <a href="#" class="detail-cta-download-kono-new" onclick="alert('Đang chuẩn bị tải tài liệu kỹ thuật CAD/PDF...'); return false;">
+                  <i data-lucide="download"></i>
+                  <span>Tải bản vẽ CAD / Brochure</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Description and Standard Sizes Table -->
+          <div class="detail-sections-container-kono-new">
+            <div class="detail-tab-section-kono-new">
+              <h3>Mô Tả Chi Tiết Sản Phẩm</h3>
+              <p id="detail-product-desc">...</p>
+            </div>
+
+            <div class="detail-tab-section-kono-new">
+              <h3>Bảng Kích Thước Sản Xuất Tiêu Chuẩn</h3>
+              <div class="table-responsive-kono-new">
+                <table class="specs-table-kono-new">
+                  <thead>
+                    <tr>
+                      <th>STT</th>
+                      <th>Kích thước (Chiều rộng x Chiều cao)</th>
+                      <th>Chất liệu khung</th>
+                      <th>Đóng gói</th>
+                    </tr>
+                  </thead>
+                  <tbody id="detail-sizes-table-body">
+                    <!-- Rendered dynamically by JS -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Related Products Bottom Section -->
+    <section class="featured-products-kono-new" style="background-color: #ffffff; border-bottom: none;">
+      <div class="container">
+        <h2 class="section-title-kono-new text-center" style="margin-bottom: 48px;">Sản Phẩm Liên Quan</h2>
+        <div class="products-grid-kono-new" id="bottom-related-grid">
+          <!-- Rendered dynamically by JS (3 cards max) -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo-text" href="index.html">KONO</a>
+        <p class="brand-desc">Giải pháp hạ tầng kỹ thuật thông minh cho kiến trúc hiện đại.</p>
+        <ul class="footer-contact">
+          <li>
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <a href="mailto:konovn2026@gmail.com">konovn2026@gmail.com</a>
+          </li>
+          <li>
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <a href="tel:0905653198">0905 653 198</a>
+          </li>
+          <li>
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <span>36 Yên Khê 3, P. Thanh Khê, Tp. Đà Nẵng</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cột 2: Fanpage -->
+      <div class="footer-column">
+        <h2>FANPAGE</h2>
+        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fkonodanang&tabs=timeline&width=340&height=340&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="100%" height="340" style="border:none;overflow:hidden;border-radius:8px;box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);background:#ffffff;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+      </div>
+
+      <!-- Cột 3: TikTok -->
+      <div class="footer-column">
+        <h2>TIKTOK</h2>
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@kono_tienichcuocsong" data-unique-id="kono_tienichcuocsong" data-embed-type="creator" style="max-width: 100%; min-width: 288px; margin: 0; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);">
+          <section>
+            <a target="_blank" href="https://www.tiktok.com/@kono_tienichcuocsong?refer=creator_embed">@kono_tienichcuocsong</a>
+          </section>
+        </blockquote>
+        <script async src="https://www.tiktok.com/embed.js"></script>
+      </div>
+
+      <!-- Cột 4: Liên kết -->
+      <div class="footer-column">
+        <h2>LIÊN KẾT</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Vấn đề</a></li>
+          <li><a href="index.html#solutions">Giải pháp</a></li>
+          <li><a href="products.html">Sản phẩm</a></li>
+          <li><a href="index.html#process">Quy trình</a></li>
+          <li><a href="index.html#benefits">Lợi ích</a></li>
+          <li><a href="index.html#projects">Dự án đã thi công</a></li>
+          <li><a href="index.html#blog">Bài viết</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Dòng Copyright & nút cuộn lên đầu trang -->
+    <div class="container footer-bottom">
+      <p>© 2026 KONO - Thiết kế và vận hành bởi <span class="highlight-text">NR Global</span></p>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#" aria-label="Lên đầu trang">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5/dist/fancybox/fancybox.umd.js"></script>
+  <script src="assets/js/products-db.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Script for product detail rendering -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Get Product ID from URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const productId = parseInt(urlParams.get('id')) || 1;
+      
+      // Find the selected product
+      const product = products.find(p => p.id === productId);
+      
+      if (!product) {
+        // Handle product not found state
+        document.getElementById('product-detail-container').innerHTML = `
+          <div class="empty-state-kono-new" style="padding: 100px 20px;">
+            <i data-lucide="alert-triangle" style="width: 48px; height: 48px; color: var(--color-yellow); margin-bottom: 16px;"></i>
+            <h4>Không tìm thấy thông tin sản phẩm</h4>
+            <p>Rất tiếc, liên kết này có thể đã lỗi thời hoặc ID sản phẩm không tồn tại trong hệ thống. Vui lòng quay lại danh sách sản phẩm.</p>
+            <a href="products.html" class="btn-reset-filters-kono-new">Quay lại trang sản phẩm</a>
+          </div>
+        `;
+        if (window.lucide) lucide.createIcons();
+        return;
+      }
+
+      // 2. Render Product Details Content
+      // Set titles & tags
+      document.title = `${product.title} - KONO`;
+      const breadcrumbEl = document.getElementById('breadcrumb-current-product');
+      if (breadcrumbEl) breadcrumbEl.innerText = product.title;
+      document.getElementById('detail-product-title').innerText = product.title;
+      document.getElementById('detail-category-tag').innerText = product.categoryName;
+      document.getElementById('detail-material-tag').innerText = product.materialName;
+      document.getElementById('detail-product-desc').innerText = product.description;
+
+      // Set Image & Lightbox
+      const mainImg = document.getElementById('product-main-image');
+      const mainImgLink = document.getElementById('product-main-image-link');
+      mainImg.src = product.image;
+      mainImg.alt = product.title;
+      mainImgLink.href = product.image;
+
+      // Render Specifications
+      const specsList = document.getElementById('detail-specs-list');
+      specsList.innerHTML = product.specs.map(spec => `
+        <li>
+          <i data-lucide="check-circle-2"></i>
+          <span>${spec}</span>
+        </li>
+      `).join('');
+
+      // Render Size Table rows
+      const tableBody = document.getElementById('detail-sizes-table-body');
+      tableBody.innerHTML = product.dimensions.map((dim, idx) => `
+        <tr>
+          <td>${idx + 1}</td>
+          <td class="font-bold-kono-new">${dim}</td>
+          <td>${product.materialName}</td>
+          <td>Hộp carton định hình / Ron bảo vệ viền</td>
+        </tr>
+      `).join('');
+
+      // 3. Render Sidebar - Products in same category
+      const sidebarList = document.getElementById('sidebar-related-list');
+      const sameCategoryProducts = products.filter(p => p.category === product.category && p.id !== product.id);
+      
+      if (sameCategoryProducts.length === 0) {
+        // If no other products in same category, show products from other categories
+        const otherProducts = products.filter(p => p.id !== product.id).slice(0, 3);
+        renderSidebarRelated(otherProducts);
+      } else {
+        renderSidebarRelated(sameCategoryProducts);
+      }
+
+      function renderSidebarRelated(list) {
+        sidebarList.innerHTML = list.map(p => `
+          <a href="product-detail.html?id=${p.id}" class="related-sidebar-item-kono-new">
+            <img src="${p.image}" alt="${p.title}">
+            <div class="related-sidebar-info-kono-new">
+              <h4>${p.title}</h4>
+              <span>Xem chi tiết <i data-lucide="chevron-right"></i></span>
+            </div>
+          </a>
+        `).join('');
+      }
+
+      // 4. Render Bottom - Related products grid (max 3 cards)
+      const bottomGrid = document.getElementById('bottom-related-grid');
+      const relatedGridList = products.filter(p => p.id !== product.id).slice(0, 3);
+      
+      bottomGrid.innerHTML = relatedGridList.map(p => `
+        <div class="product-card-item-kono-new">
+          <a href="product-detail.html?id=${p.id}" class="product-card-img-link-kono-new">
+            <div class="product-card-img-wrapper-kono-new">
+              <img src="${p.image}" alt="${p.title}" loading="lazy">
+            </div>
+          </a>
+          <div class="product-card-info-kono-new">
+            <h4 class="product-card-title-kono-new">
+              <a href="product-detail.html?id=${p.id}">${p.title}</a>
+            </h4>
+            <div class="product-card-footer-kono-new">
+              <div class="product-card-actions-kono-new">
+                <a href="product-detail.html?id=${p.id}" class="btn-card-primary-kono-new">
+                  <span>Xem chi tiết</span>
+                </a>
+                <a href="tel:0905653198" class="btn-card-secondary-kono-new" aria-label="Gọi hotline">
+                  <i data-lucide="phone"></i>
+                  <span>Gọi ngay</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Re-bind Lucide icons
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // Initialize Fancybox for main image
+      if (window.Fancybox) {
+        Fancybox.bind('[data-fancybox="product"]', {
+          infinite: true,
+          transitionEffect: "fade"
+        });
+      }
+      
+      // Update sidebar active link highlights based on current product category
+      const sidebarLinks = document.querySelectorAll('.filter-list-kono-new a');
+      sidebarLinks.forEach(link => {
+        const cat = link.getAttribute('href').split('category=')[1];
+        if (cat === product.category) {
+          link.classList.add('active');
+        }
+      });
+    });
+  </script>
+</body>
+</html>

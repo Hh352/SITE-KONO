@@ -1,0 +1,253 @@
+/* Contact Page Styles for KONO */
+
+.contact-page-wrapper {
+  position: relative;
+  background-color: #fcfcfc;
+  padding-bottom: 80px;
+  z-index: 1;
+}
+
+.contact-page-wrapper::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 450px;
+  background-image: radial-gradient(#dcdcdc 1px, transparent 1px);
+  background-size: 24px 24px;
+  z-index: -2;
+}
+
+.contact-page-wrapper::after {
+  content: "";
+  position: absolute;
+  top: 320px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background-color: #e5e5e5;
+  z-index: -1;
+}
+
+.contact-hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+}
+
+.contact-hero h1 {
+  font-size: clamp(36px, 4vw, 48px);
+  color: var(--color-blue);
+  margin-bottom: 20px;
+  font-weight: 800;
+}
+
+.contact-hero p {
+  max-width: 600px;
+  margin: 0 auto;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.contact-main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 80px;
+  align-items: flex-start;
+  margin-top: -20px;
+}
+
+@media (max-width: 991px) {
+  .contact-main {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  .contact-page-wrapper::after {
+    display: none;
+  }
+}
+
+/* Left Form Box */
+.contact-form-box {
+  background: var(--color-white);
+  border-top: 4px solid var(--color-yellow);
+  border-radius: 12px;
+  padding: 40px;
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.08);
+}
+
+.contact-form-box h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: var(--color-blue);
+  font-weight: 700;
+}
+
+.form-divider {
+  height: 1px;
+  background-color: #eaeaea;
+  margin-bottom: 30px;
+}
+
+.contact-form {
+  display: grid;
+  gap: 24px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: var(--color-text);
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #dcdcdc;
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  background: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: var(--color-yellow);
+  box-shadow: 0 0 0 3px rgba(245, 166, 35, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 140px;
+}
+
+.btn-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: var(--color-yellow);
+  color: var(--color-blue);
+  border: none;
+  padding: 16px 32px;
+  border-radius: 40px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+  width: max-content;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.btn-submit:hover {
+  background: #e5961b;
+  transform: translateY(-2px);
+}
+
+/* Right Info */
+.contact-info-box {
+  padding-top: 20px;
+}
+
+.contact-info-box h3 {
+  font-size: 28px;
+  margin-bottom: 16px;
+  color: var(--color-blue);
+  font-weight: 700;
+}
+
+.info-divider {
+  width: 50px;
+  height: 3px;
+  background: var(--color-yellow);
+  margin-bottom: 30px;
+}
+
+.info-cards {
+  display: grid;
+  gap: 20px;
+}
+
+.info-card {
+  background: var(--color-blue);
+  color: var(--color-white);
+  padding: 24px;
+  border-radius: 12px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  box-shadow: 0 10px 24px rgba(11, 47, 97, 0.15);
+}
+
+.info-icon {
+  width: 48px;
+  height: 48px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-yellow);
+}
+
+.info-icon [data-lucide] {
+  width: 22px;
+  height: 22px;
+}
+
+.info-content span {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 6px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.info-content strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.contact-map {
+  margin-top: 60px;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  background: #ffffff;
+}
+
+.contact-map iframe {
+  width: 100%;
+  height: 500px;
+  border: 0;
+  display: block;
+}

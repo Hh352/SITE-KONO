@@ -1,0 +1,434 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Danh Sách Sản Phẩm - KONO | Giải Pháp Hạ Tầng Kỹ Thuật Thông Minh</title>
+  <meta name="description" content="Danh mục cửa thăm hộp kỹ thuật, nắp che van nước, cửa thăm trần thạch cao chính hãng KONO. Thẩm mỹ - bền đẹp - tiện lợi.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    /* Active main navigation tab */
+    .nav-link.active {
+      color: var(--color-yellow) !important;
+    }
+    .nav-link.active::after {
+      width: 100% !important;
+    }
+    
+
+    /* Style for empty state */
+    .empty-state-kono-new {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 60px 20px;
+      background-color: #ffffff;
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(0, 0, 0, 0.05);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .empty-state-kono-new [data-lucide] {
+      width: 48px;
+      height: 48px;
+      color: rgba(0, 0, 0, 0.25);
+    }
+
+    .empty-state-kono-new h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--color-blue);
+      margin: 0;
+    }
+
+    .empty-state-kono-new p {
+      font-size: 14px;
+      color: var(--color-text-light);
+      margin: 0;
+      max-width: 400px;
+    }
+
+    .btn-reset-filters-kono-new {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 38px;
+      padding: 0 16px;
+      background-color: var(--color-yellow);
+      color: var(--color-blue);
+      font-size: 13px;
+      font-weight: 700;
+      border-radius: var(--radius-md);
+      transition: background-color 0.2s ease;
+      margin-top: 8px;
+      cursor: pointer;
+    }
+
+    .btn-reset-filters-kono-new:hover {
+      background-color: #e09310;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="site-logo" href="index.html" aria-label="KONO">
+        <img src="assets/images/KONO-logo.png" alt="KONO Tiện ích cuộc sống">
+      </a>
+
+      <nav class="main-nav" aria-label="Menu chính">
+        <a class="nav-link" href="index.html">Vấn đề</a>
+        <a class="nav-link" href="products.html">Giải pháp</a>
+        <a class="nav-link" href="index.html#process">Quy trình</a>
+        <a class="nav-link" href="index.html#benefits">Lợi ích</a>
+        <a class="nav-link" href="index.html#projects">Dự án đã thi công</a>
+        <a class="nav-link" href="index.html#blog">Bài viết</a>
+        <a class="nav-link" href="contact.html">Liên hệ</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="hotline-text">Hotline: 0905 653 198</span>
+        <a class="quote-button" href="index.html#contact">
+          <span>NHẬN BÁO GIÁ</span>
+        </a>
+      </div>
+
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false" data-menu-toggle>
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <div class="mobile-menu" data-mobile-menu>
+      <nav aria-label="Menu di động">
+        <a href="index.html">Vấn đề</a>
+        <a href="products.html" class="active">Giải pháp</a>
+        <a href="index.html#process">Quy trình</a>
+        <a href="index.html#benefits">Lợi ích</a>
+        <a href="index.html#projects">Dự án đã thi công</a>
+        <a href="index.html#blog">Bài viết</a>
+        <a href="contact.html">Liên hệ</a>
+      </nav>
+      <div class="mobile-actions">
+        <span class="hotline-text">Hotline: 0905 653 198</span>
+        <a class="quote-button" href="index.html#contact">
+          <span>NHẬN BÁO GIÁ</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Product Layout Section -->
+    <section class="products-layout-kono-new">
+      <div class="container products-layout-inner-kono-new">
+        
+        <!-- Sidebar Filters -->
+        <aside class="products-sidebar-kono-new">
+          
+          <!-- Search Card -->
+          <div class="filter-card-kono-new">
+            <h3>
+              <i data-lucide="search"></i>
+              <span>Tìm kiếm</span>
+            </h3>
+            <div class="search-bar-kono-new">
+              <input type="text" id="search-input" placeholder="Tìm tên, thông số...">
+              <button type="button" aria-label="Tìm kiếm">
+                <i data-lucide="search"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Category Filter Card -->
+          <div class="filter-card-kono-new">
+            <h3>
+              <i data-lucide="layout-grid"></i>
+              <span>Danh mục sản phẩm</span>
+            </h3>
+            <ul class="filter-list-kono-new" id="category-filter">
+              <li>
+                <a href="#" class="active" data-category="all">
+                  <span>Tất cả sản phẩm</span>
+                  <span class="filter-count-kono-new" id="count-all">0</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-category="cua-tham-hop-ky-thuat">
+                  <span>Cửa thăm hộp kỹ thuật</span>
+                  <span class="filter-count-kono-new" id="count-cua-tham-hop-ky-thuat">0</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-category="cua-tham-tran">
+                  <span>Cửa thăm trần</span>
+                  <span class="filter-count-kono-new" id="count-cua-tham-tran">0</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-category="nap-che-van-nuoc">
+                  <span>Nắp che van nước</span>
+                  <span class="filter-count-kono-new" id="count-nap-che-van-nuoc">0</span>
+                </a>
+              </li>
+              <li>
+                <a href="#" data-category="cua-ky-thuat-tu-dien">
+                  <span>Cửa kỹ thuật tủ điện</span>
+                  <span class="filter-count-kono-new" id="count-cua-ky-thuat-tu-dien">0</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+
+        </aside>
+
+        <!-- Product Content Area -->
+        <div class="products-content-kono-new">
+          <!-- Products Grid -->
+          <div class="products-grid-kono-new" id="products-grid">
+            <!-- Products will be generated dynamically by JavaScript -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="footer-logo-text" href="index.html">KONO</a>
+        <p class="brand-desc">Giải pháp hạ tầng kỹ thuật thông minh cho kiến trúc hiện đại.</p>
+        <ul class="footer-contact">
+          <li>
+            <i data-lucide="mail" aria-hidden="true"></i>
+            <a href="mailto:konovn2026@gmail.com">konovn2026@gmail.com</a>
+          </li>
+          <li>
+            <i data-lucide="phone" aria-hidden="true"></i>
+            <a href="tel:0905653198">0905 653 198</a>
+          </li>
+          <li>
+            <i data-lucide="map-pin" aria-hidden="true"></i>
+            <span>36 Yên Khê 3, P. Thanh Khê, Tp. Đà Nẵng</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Cột 2: Fanpage -->
+      <div class="footer-column">
+        <h2>FANPAGE</h2>
+        <iframe src="https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fkonodanang&tabs=timeline&width=340&height=340&small_header=true&adapt_container_width=true&hide_cover=false&show_facepile=true&appId" width="100%" height="340" style="border:none;overflow:hidden;border-radius:8px;box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);background:#ffffff;" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe>
+      </div>
+
+      <!-- Cột 3: TikTok -->
+      <div class="footer-column">
+        <h2>TIKTOK</h2>
+        <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@kono_tienichcuocsong" data-unique-id="kono_tienichcuocsong" data-embed-type="creator" style="max-width: 100%; min-width: 288px; margin: 0; border-radius: 8px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);">
+          <section>
+            <a target="_blank" href="https://www.tiktok.com/@kono_tienichcuocsong?refer=creator_embed">@kono_tienichcuocsong</a>
+          </section>
+        </blockquote>
+        <script async src="https://www.tiktok.com/embed.js"></script>
+      </div>
+
+      <!-- Cột 4: Liên kết -->
+      <div class="footer-column">
+        <h2>LIÊN KẾT</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Vấn đề</a></li>
+          <li><a href="index.html#solutions">Giải pháp</a></li>
+          <li><a href="products.html">Sản phẩm</a></li>
+          <li><a href="index.html#process">Quy trình</a></li>
+          <li><a href="index.html#benefits">Lợi ích</a></li>
+          <li><a href="index.html#projects">Dự án đã thi công</a></li>
+          <li><a href="index.html#blog">Bài viết</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Dòng Copyright & nút cuộn lên đầu trang -->
+    <div class="container footer-bottom">
+      <p>© 2026 KONO - Thiết kế và vận hành bởi <span class="highlight-text">NR Global</span></p>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#" aria-label="Lên đầu trang">
+    <i data-lucide="arrow-up" aria-hidden="true"></i>
+  </a>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="assets/js/products-db.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <!-- Script for local search and filtering -->
+  <script>
+    // State
+    const urlParams = new URLSearchParams(window.location.search);
+    const catParam = urlParams.get('category');
+    const searchParam = urlParams.get('search');
+
+    const state = {
+      searchQuery: searchParam ? searchParam.trim() : '',
+      category: catParam ? catParam.trim() : 'all'
+    };
+
+    // DOM Elements
+    const productsGrid = document.getElementById('products-grid');
+    const searchInput = document.getElementById('search-input');
+    const categoryFilter = document.getElementById('category-filter');
+
+    // Init function
+    function init() {
+      if (state.searchQuery) {
+        searchInput.value = state.searchQuery;
+      }
+      updateActiveCategoryUI();
+      renderProducts();
+      updateFilterCounts();
+      bindEvents();
+    }
+
+    // Bind Event Listeners
+    function bindEvents() {
+      // Search input listener
+      searchInput.addEventListener('input', (e) => {
+        state.searchQuery = e.target.value.trim();
+        renderProducts();
+      });
+
+      // Category filter links listener
+      categoryFilter.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          categoryFilter.querySelectorAll('a').forEach(a => a.classList.remove('active'));
+          link.classList.add('active');
+          state.category = link.getAttribute('data-category');
+          
+          // Clear URL query parameters to avoid search/category conflict
+          const newUrl = window.location.protocol + "//" + window.location.host + window.location.pathname + `?category=${state.category}`;
+          window.history.pushState({ path: newUrl }, '', newUrl);
+          
+          renderProducts();
+        });
+      });
+    }
+
+    // Update active category class on links
+    function updateActiveCategoryUI() {
+      categoryFilter.querySelectorAll('a').forEach(a => {
+        if (a.getAttribute('data-category') === state.category) {
+          a.classList.add('active');
+        } else {
+          a.classList.remove('active');
+        }
+      });
+    }
+
+    // Render Products Grid
+    function renderProducts() {
+      const filtered = products.filter(product => {
+        const matchesSearch = product.title.toLowerCase().includes(state.searchQuery.toLowerCase()) ||
+          product.description.toLowerCase().includes(state.searchQuery.toLowerCase()) ||
+          product.specs.some(spec => spec.toLowerCase().includes(state.searchQuery.toLowerCase()));
+        
+        const matchesCategory = state.category === 'all' || product.category === state.category;
+
+        return matchesSearch && matchesCategory;
+      });
+
+      productsGrid.innerHTML = '';
+
+      if (filtered.length === 0) {
+        productsGrid.innerHTML = `
+          <div class="empty-state-kono-new">
+            <i data-lucide="search"></i>
+            <h4>Không tìm thấy sản phẩm</h4>
+            <p>Rất tiếc, không có sản phẩm nào khớp với tìm kiếm hoặc bộ lọc hiện tại của bạn. Vui lòng thử lại với từ khóa khác.</p>
+            <button class="btn-reset-filters-kono-new" onclick="resetFilters()">Đặt lại bộ lọc</button>
+          </div>
+        `;
+      } else {
+        filtered.forEach(product => {
+          const card = document.createElement('div');
+          card.className = 'product-card-item-kono-new';
+          card.innerHTML = `
+            <a href="product-detail.html?id=${product.id}" class="product-card-img-link-kono-new">
+              <div class="product-card-img-wrapper-kono-new">
+                <img src="${product.image}" alt="${product.title}">
+              </div>
+            </a>
+            <div class="product-card-info-kono-new">
+              <h4 class="product-card-title-kono-new">
+                <a href="product-detail.html?id=${product.id}">${product.title}</a>
+              </h4>
+              <div class="product-card-footer-kono-new">
+                <div class="product-card-actions-kono-new">
+                  <a href="product-detail.html?id=${product.id}" class="btn-card-primary-kono-new">
+                    <span>Xem chi tiết</span>
+                  </a>
+                  <a href="tel:0905653198" class="btn-card-secondary-kono-new" aria-label="Gọi hotline">
+                    <i data-lucide="phone"></i>
+                    <span>Gọi ngay</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          `;
+          productsGrid.appendChild(card);
+        });
+      }
+
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+    }
+
+    // Reset all filters
+    window.resetFilters = function() {
+      state.searchQuery = '';
+      state.category = 'all';
+      searchInput.value = '';
+      
+      const newUrl = window.location.protocol + "//" + window.location.host + window.location.pathname;
+      window.history.pushState({ path: newUrl }, '', newUrl);
+
+      updateActiveCategoryUI();
+      renderProducts();
+    };
+
+    // Update Filter Counts
+    function updateFilterCounts() {
+      const catCounts = {
+        all: products.length,
+        'cua-tham-hop-ky-thuat': 0,
+        'cua-tham-tran': 0,
+        'nap-che-van-nuoc': 0,
+        'cua-ky-thuat-tu-dien': 0
+      };
+
+      products.forEach(product => {
+        if (catCounts[product.category] !== undefined) {
+          catCounts[product.category]++;
+        }
+      });
+
+      document.getElementById('count-all').innerText = catCounts.all;
+      document.getElementById('count-cua-tham-hop-ky-thuat').innerText = catCounts['cua-tham-hop-ky-thuat'];
+      document.getElementById('count-cua-tham-tran').innerText = catCounts['cua-tham-tran'];
+      document.getElementById('count-nap-che-van-nuoc').innerText = catCounts['nap-che-van-nuoc'];
+      document.getElementById('count-cua-ky-thuat-tu-dien').innerText = catCounts['cua-ky-thuat-tu-dien'];
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      init();
+    });
+  </script>
+</body>
+</html>
